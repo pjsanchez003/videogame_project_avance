@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Videojuegos</title>
+</head>
+<body>
+    <h1>Videojuegos</h1>
+    <ul>
+        {% for juego in videojuegos %}
+            <li>
+                <strong>{{ juego.nombre }}</strong> - {{ juego.genero }} - {{ juego.plataforma }}<br>
+                Lanzamiento: {{ juego.fecha_lanzamiento }}<br>
+                {{ juego.descripcion }}
+            </li>
+        {% empty %}
+            <li>No hay videojuegos registrados.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
